@@ -1,41 +1,20 @@
-# Pakistan Ex-Servicemen Association – Gambat
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-### خدمت • اتحاد • وقار • فلاح
+# Run and deploy your AI Studio app
 
-An Independent Non-Political Welfare Organization.
+This contains everything you need to run your app locally.
 
-## About Us
+View your app in AI Studio: https://ai.studio/apps/2728e654-9b6e-4ffe-9f53-07d5284f41e6
 
-Pakistan Ex-Servicemen Association – Gambat is dedicated to supporting retired defence personnel and families of martyrs.
+## Run Locally
 
-## President
+**Prerequisites:**  Node.js
 
-**Mumtaz Ali Khuhro**
 
-## Membership Eligibility
-
-- Pakistan Army
-- Pakistan Navy
-- Pakistan Air Force
-- Pakistan Rangers
-- Other Defence Forces
-
-Membership is open to eligible retired personnel of Tehsil Gambat.
-
-## Website Languages
-
-- Urdu
-- English
-- Sindhi
-
-## Project Development
-
-Phase 1: Website Design & Brand Identity
-
-Phase 2: Membership Management System
-
-Phase 3: Member & Admin Dashboard
-
-Phase 4: Welfare Management System
-
-Phase 5: Notifications & Advanced Features
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

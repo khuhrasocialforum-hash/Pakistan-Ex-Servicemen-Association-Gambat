@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #F5F4EF;
+    color: #202923;
+  }
+}
+
+.font-urdu {
+  font-family: 'Noto Nastaliq Urdu', serif;
+}
+
+.font-sindhi {
+  font-family: 'Noto Sans Sindhi', sans-serif;
+}
+
+.bg-military-green {
+  background-color: #183C2B;
+}
+
+.bg-army-green {
+  background-color: #286044;
+}
+
+.text-royal-gold {
+  color: #D4AF37;
+}
+
+.bg-royal-gold {
+  background-color: #D4AF37;
+}
+
+.border-royal-gold {
+  border-color: #D4AF37;
+}
+
+.text-charcoal {
+  color: #202923;
+}
+
+.bg-off-white {
+  background-color: #F5F4EF;
+}
+
+/* Custom gold gradient */
+.gold-gradient {
+  background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA7C11 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #F9F1D8 0%, #D4AF37 50%, #C59B27 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
